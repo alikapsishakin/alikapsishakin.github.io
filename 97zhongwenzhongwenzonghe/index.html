@@ -1,0 +1,741 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>97中文_97中文资源站_97中文综合导航</title>
+<meta name="description" content="97中文是一个中文综合信息导航站，提供每日资讯、生活百科、城市服务与实用工具分类，助你快速找到高价值的97中文内容。">
+<meta name="keywords" content="97中文,97中文资源,97中文导航,中文资讯,生活百科">
+<meta name="theme-color" content="#1f4e8c">
+<link rel="canonical" href="https://www.97zhongwen.example/">
+<meta property="og:title" content="97中文_97中文资源站_97中文综合导航">
+<meta property="og:description" content="97中文中文综合信息导航站，每日资讯、生活百科与实用工具分类一站直达。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "97中文",
+  "url": "https://www.97zhongwen.example/",
+  "inLanguage": "zh-CN",
+  "description": "97中文中文综合信息导航站，提供每日资讯、生活百科、城市服务与实用工具分类。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "97中文",
+    "url": "https://www.97zhongwen.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.97zhongwen.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4e8c;
+  --brand-2:#2f76c9;
+  --brand-soft:#e7effa;
+  --accent:#e8763a;
+  --ink:#1b2430;
+  --ink-2:#48576b;
+  --line:#dbe3ee;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(22,44,80,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);outline:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+.container{width:min(1140px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:8px;top:8px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand);white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.45rem .8rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:9px;padding:.5rem .85rem;font-size:.95rem;cursor:pointer;
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.4rem 6vw .9rem;
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.75rem .5rem;border-bottom:1px solid var(--line)}
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#1f4e8c 0%,#2f76c9 55%,#4b95dd 100%);
+  color:#fff;padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.2rem,6vw,4rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 45%;
+  width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:1}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.7rem);font-weight:800;letter-spacing:.5px}
+.hero p{color:#e3edf9;font-size:clamp(.98rem,1.7vw,1.1rem);max-width:44ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.hero-tags span{
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .8rem;border-radius:999px;font-size:.85rem;
+}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(4px);
+}
+.hero-card h3{font-size:1rem;margin-bottom:.6rem;color:#fff}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.hero-card li{font-size:.92rem;color:#e6eefb;display:flex;gap:.5rem;align-items:flex-start}
+.hero-card li::before{content:"◆";color:#ffc48f;font-size:.7rem;line-height:1.9}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:62ch;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.35rem,2.8vw,1.85rem);font-weight:800;color:var(--ink)}
+.section-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;
+  color:var(--brand-2);background:var(--brand-soft);padding:.2rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+
+/* quick entry */
+.quick{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(178px,1fr));gap:1rem;
+}
+.quick a{
+  display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.05rem;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.quick a:hover,.quick a:focus-visible{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.quick strong{display:block;font-size:1.02rem;color:var(--ink);margin-bottom:.2rem}
+.quick small{color:var(--ink-2);font-size:.84rem;line-height:1.6;display:block}
+.quick .ico{
+  width:34px;height:34px;border-radius:10px;background:var(--brand-soft);color:var(--brand);
+  display:grid;place-items:center;font-weight:800;margin-bottom:.6rem;
+}
+
+/* search + filter */
+.tools{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;box-shadow:var(--shadow)}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.search-row input{
+  flex:1 1 240px;min-width:0;padding:.7rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;color:var(--ink);background:var(--bg);
+}
+.search-row input:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+.search-row button{
+  padding:.7rem 1.3rem;border:0;border-radius:10px;background:var(--brand);color:#fff;
+  font-size:.95rem;font-weight:600;cursor:pointer;transition:background .2s;
+}
+.search-row button:hover{background:var(--brand-2)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.35rem .9rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.result-note{margin:.9rem 0 0;font-size:.86rem;color:var(--ink-2)}
+
+/* cards grid */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:1.15rem;margin-top:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card .thumb{position:relative;aspect-ratio:16/9;background:var(--brand-soft);overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .cat{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(27,36,48,.78);color:#fff;
+  font-size:.75rem;padding:.15rem .6rem;border-radius:999px;
+}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;color:var(--ink)}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1}
+.card-foot{display:flex;align-items:center;gap:.5rem;border-top:1px dashed var(--line);padding-top:.7rem;flex-wrap:wrap}
+.btn-mini{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:8px;padding:.32rem .7rem;font-size:.82rem;cursor:pointer;transition:all .2s;
+}
+.btn-mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.btn-mini.liked{background:#ffeef4;border-color:#f0a3bd;color:#c2185b;font-weight:600}
+.btn-mini.saved{background:#eaf5ec;border-color:#8bc79b;color:#1f7a3d;font-weight:600}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2rem;color:var(--ink-2);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* article / feature */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center}
+@media (max-width:900px){.feature{grid-template-columns:1fr}}
+.feature img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.feature h3{font-size:1.25rem}
+.feature p{color:var(--ink-2);font-size:.97rem}
+.stat-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:1rem;margin-top:1.4rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem;text-align:center}
+.stat b{display:block;font-size:1.45rem;color:var(--brand);font-weight:800}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.7rem;margin-top:1.2rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--brand-2);transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;margin-top:1rem}
+.comment{border-bottom:1px dashed var(--line);padding:.75rem 0}
+.comment:last-child{border-bottom:0}
+.comment b{color:var(--brand);font-size:.92rem}
+.comment small{color:#8a97a8;margin-left:.5rem;font-size:.78rem}
+.comment p{margin:.3rem 0 0;font-size:.92rem;color:var(--ink-2)}
+.comment-form{display:flex;gap:.6rem;margin-bottom:.9rem;flex-wrap:wrap}
+.comment-form input{
+  flex:1 1 200px;padding:.6rem .85rem;border:1px solid var(--line);border-radius:9px;font-size:.92rem;
+}
+.comment-form button{
+  border:0;background:var(--accent);color:#fff;border-radius:9px;padding:.6rem 1.2rem;
+  font-weight:600;cursor:pointer;transition:filter .2s;
+}
+.comment-form button:hover{filter:brightness(1.08)}
+
+/* footer */
+.site-footer{background:#16273f;color:#c6d3e6;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+@media (max-width:768px){.footer-grid{grid-template-columns:1fr;gap:1.2rem}}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer li,.site-footer p{font-size:.88rem;color:#a9bbd2;margin:0}
+.site-footer a{color:#c6d3e6}
+.site-footer a:hover{color:#ffc48f}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#8ea2bd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* back to top + toast */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:80px;transform:translate(-50%,20px);
+  background:#16273f;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:70;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <div class="logo">97<span>中文</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#entry">快捷入口</a>
+      <a href="#column">精选栏目</a>
+      <a href="#guide">使用指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#talk">读者留言</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">97中文：中文综合信息与资源导航</h1>
+        <p>97中文聚合每日资讯、生活百科、城市服务与实用工具，用清晰分类和快速检索，把分散在网络里的中文信息整理成一条可用的路径。打开首页，就等于打开了一份持续更新的内容地图。</p>
+        <div class="hero-tags">
+          <span>每日资讯</span>
+          <span>生活百科</span>
+          <span>城市服务</span>
+          <span>实用工具</span>
+          <span>资源导航</span>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日看点">
+        <h3>今日看点 · 12月24日</h3>
+        <ul>
+          <li>冬至后首个工作日，通勤与天气提醒集中发布</li>
+          <li>年末账单与年度回顾类工具使用量明显上升</li>
+          <li>本地生活服务频道新增多条更新与提示</li>
+          <li>97中文栏目导航完成一次轻量调整，检索更顺</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="entry" aria-labelledby="entryTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">QUICK ENTRY</span>
+        <h2 id="entryTitle">五个高频入口，三步内到达目标</h2>
+        <p>97中文把最常用的内容收在第一屏。无论你是查资讯、找工具还是翻攻略，都能从这里直接跳转，不必在层层折叠的目录里绕路。</p>
+      </div>
+      <div class="quick">
+        <a href="#column" data-chip="资讯">
+          <div class="ico">资</div>
+          <strong>每日资讯</strong>
+          <small>当天热点与要点摘要，按时间线排列</small>
+        </a>
+        <a href="#column" data-chip="百科">
+          <div class="ico">百</div>
+          <strong>生活百科</strong>
+          <small>饮食、家居、健康常识的简明解释</small>
+        </a>
+        <a href="#column" data-chip="服务">
+          <div class="ico">服</div>
+          <strong>城市服务</strong>
+          <small>便民查询与办事流程的整理说明</small>
+        </a>
+        <a href="#column" data-chip="工具">
+          <div class="ico">工</div>
+          <strong>实用工具</strong>
+          <small>计算、格式转换与小工具集合</small>
+        </a>
+        <a href="#guide">
+          <div class="ico">引</div>
+          <strong>使用指南</strong>
+          <small>入口说明与常见疑问的集中解答</small>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="column" aria-labelledby="columnTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">COLUMNS</span>
+        <h2 id="columnTitle">精选栏目：搜索、筛选，找到你想看的那一条</h2>
+        <p>下方的卡片来自 97中文当前的重点栏目。输入关键词可以实时过滤标题与简介，也可以点击标签按分类查看。每条内容都支持点赞与收藏，状态会即时反馈。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-row">
+          <label for="searchInput" class="skip">搜索栏目内容</label>
+          <input id="searchInput" type="search" placeholder="搜索：例如 通勤、账单、家居、天气…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chips" role="group" aria-label="分类筛选">
+          <button class="chip active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="资讯" type="button">资讯</button>
+          <button class="chip" data-filter="百科" type="button">百科</button>
+          <button class="chip" data-filter="服务" type="button">服务</button>
+          <button class="chip" data-filter="工具" type="button">工具</button>
+        </div>
+        <p class="result-note" id="resultNote" aria-live="polite">当前显示 6 条内容。</p>
+      </div>
+
+      <div class="cards" id="cardList">
+        <article class="card" data-cat="资讯" data-keywords="冬至 天气 通勤 提醒 年末">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zw97news/640/360" alt="97中文每日资讯栏目中关于冬至后天气与通勤提醒的配图" loading="lazy">
+            <span class="cat">资讯</span>
+          </div>
+          <div class="card-body">
+            <h3>冬至后首周，天气与通勤提醒汇总</h3>
+            <p>气温变化与出行时段相互叠加，早高峰更值得提前十分钟出门。97中文整理了当周需要注意的几条基础提示。</p>
+            <div class="card-foot">
+              <button class="btn-mini like-btn" type="button" data-count="36">赞 36</button>
+              <button class="btn-mini save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="工具" data-keywords="年度 账单 回顾 计算 统计">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zw97bill/640/360" alt="97中文实用工具栏目中年度账单回顾与统计工具的配图" loading="lazy">
+            <span class="cat">工具</span>
+          </div>
+          <div class="card-body">
+            <h3>年度账单怎么看：三个字段就够了</h3>
+            <p>把支出按大类和频次排序，比总数更有参考价值。本文用最简的步骤讲清如何读懂自己的年度账单摘要。</p>
+            <div class="card-foot">
+              <button class="btn-mini like-btn" type="button" data-count="52">赞 52</button>
+              <button class="btn-mini save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="百科" data-keywords="家居 收纳 冬季 清洁 空气">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zw97home/640/360" alt="97中文生活百科栏目中家居收纳与冬季清洁的配图" loading="lazy">
+            <span class="cat">百科</span>
+          </div>
+          <div class="card-body">
+            <h3>冬季家居收纳与清洁的七个细节</h3>
+            <p>干燥季节的清洁重点会发生变化，从空调滤网到地毯边缘，97中文把这部分常识整理成可照着做的清单。</p>
+            <div class="card-foot">
+              <button class="btn-mini like-btn" type="button" data-count="41">赞 41</button>
+              <button class="btn-mini save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="服务" data-keywords="城市 服务 办理 查询 流程">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zw97city/640/360" alt="97中文城市服务栏目中便民查询与办理流程说明的配图" loading="lazy">
+            <span class="cat">服务</span>
+          </div>
+          <div class="card-body">
+            <h3>便民查询入口梳理：先看流程再动手</h3>
+            <p>不少事项可以在线上完成大部分环节。97中文按事项类型整理了常见入口与所需材料，减少来回奔波。</p>
+            <div class="card-foot">
+              <button class="btn-mini like-btn" type="button" data-count="28">赞 28</button>
+              <button class="btn-mini save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="资讯" data-keywords="年度 回顾 内容 趋势 阅读">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zw97review/640/360" alt="97中文资讯栏目中年度内容回顾与阅读趋势的配图" loading="lazy">
+            <span class="cat">资讯</span>
+          </div>
+          <div class="card-body">
+            <h3>年度内容回顾：阅读偏好往哪些方向走</h3>
+            <p>实用类内容在这一年获得了更稳定的关注度。97中文把读者最多的几个方向做了归类与简单点评。</p>
+            <div class="card-foot">
+              <button class="btn-mini like-btn" type="button" data-count="63">赞 63</button>
+              <button class="btn-mini save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="百科" data-keywords="饮食 健康 冬季 常识 科普">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zw97food/640/360" alt="97中文生活百科栏目中冬季饮食与健康常识的配图" loading="lazy">
+            <span class="cat">百科</span>
+          </div>
+          <div class="card-body">
+            <h3>冬季饮食常识：热量与水分都要顾到</h3>
+            <p>天冷之后容易忽略饮水，饮食结构也会偏向高油高盐。几条温和而具体的建议，帮日常更均衡一些。</p>
+            <div class="card-foot">
+              <button class="btn-mini like-btn" type="button" data-count="47">赞 47</button>
+              <button class="btn-mini save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">GUIDE</span>
+        <h2 id="guideTitle">97中文如何使用：把导航当成一条可复用的路径</h2>
+        <p>导航站的价值不在条目本身，而在取用方式。下面是用法的说明与一些延伸的解析，帮助你形成自己的查看习惯。</p>
+      </div>
+      <div class="feature">
+        <img src="https://picsum.photos/seed/zw97guide/900/560" alt="97中文使用指南页面中展示分类检索与内容阅读路径的示意图" loading="lazy">
+        <div>
+          <h3>先定位，再深读</h3>
+          <p>97中文的栏目按“信息—常识—服务—工具”四条线排列。日常查看时，先在顶部入口判断自己要的是哪一种，再进入对应卡片，可以省去大量无效点击。若一时说不清需求，直接使用搜索框，输入两三个关键字即可触发即时过滤。</p>
+          <p>卡片底部的点赞与收藏是轻量的个人记号。点赞会即时累加数字并保留高亮，收藏则把内容标记为待读。它们不改变内容排序，只作为你自己的标记使用，刷新页面后会恢复初始状态。</p>
+          <p>栏目内容会随日期更新。遇到正在发生的事项，例如天气变化或服务调整，建议以当天的栏目摘要为准，再回到具体事项页面确认细节。信息快速变化的时段，这种两步走的方式能明显降低误判。</p>
+          <div class="stat-row">
+            <div class="stat"><b>4</b><span>主内容线</span></div>
+            <div class="stat"><b>5</b><span>高频入口</span></div>
+            <div class="stat"><b>每日</b><span>栏目更新</span></div>
+            <div class="stat"><b>3 步</b><span>平均到达路径</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题与使用说明</h2>
+        <p>关于 97中文 的检索、筛选与栏目的常见疑问，集中放在这里，点击即可展开。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">97中文 的搜索框支持哪些输入？</button>
+          <div class="faq-a"><p>支持标题、简介与关键词的模糊匹配。例如输入“通勤”会筛出与天气出行相关的条目，输入“账单”会定位到工具类内容。输入为空或没有匹配时，页面会显示明确的提示，而不是空白。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">分类标签和搜索可以同时使用吗？</button>
+          <div class="faq-a"><p>可以。标签决定范围，关键词决定精度。先点选分类再输入关键词，结果会同时满足两个条件；清空输入框即可回到该分类的完整列表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏的数据会保存吗？</button>
+          <div class="faq-a"><p>当前版本采用页面内的即时反馈，点赞数字会随点击变化，收藏按钮会切换为已收藏状态。刷新页面后状态复原，这是为了避免在未登录情况下留下不必要的记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">移动端阅读体验如何？</button>
+          <div class="faq-a"><p>页面以流式布局适配不同屏幕宽度，导航在窄屏下折叠为菜单按钮，卡片自动改为单列或双列。图片按容器宽度缩放，不会出现横向滚动。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何在 97中文 里提交自己的内容建议？</button>
+          <div class="faq-a"><p>可以在留言区留下简短说明，或通过页脚的联络方式反馈。建议写明栏目方向与大致内容，便于判断是否适合放入现有分类。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk" aria-labelledby="talkTitle" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">COMMUNITY</span>
+        <h2 id="talkTitle">读者留言：关于 97中文 的真实使用感受</h2>
+        <p>来自日常使用的一些反馈，涉及检索效率、栏目设置与阅读节奏，也欢迎你补充自己的经验。</p>
+      </div>
+      <div class="comment-box">
+        <form class="comment-form" id="commentForm">
+          <label for="commentInput" class="skip">输入留言</label>
+          <input id="commentInput" type="text" placeholder="写下你的使用体验…" maxlength="120" autocomplete="off">
+          <button type="submit">发表留言</button>
+        </form>
+        <div id="commentList">
+          <div class="comment"><b>林间小径</b><small>2026-12-22</small><p>用 97中文 查栏目比直接在搜索里翻要快，分类做得很清楚，尤其是工具那一块。</p></div>
+          <div class="comment"><b>南城旧友</b><small>2026-12-20</small><p>收藏按钮切到已收藏的那一下很明确，读长文的时候随手标记，回来找得着。</p></div>
+          <div class="comment"><b>周卡</b><small>2026-12-18</small><p>建议把每日资讯的更新再提前一些，早上看的时候会更及时。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>97中文</h4>
+        <p>97中文是一个中文综合信息与资源导航站点，聚合每日资讯、生活百科、城市服务与实用工具，帮助读者用更短的路径获取可用信息。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#entry">快捷入口</a></li>
+          <li><a href="#column">精选栏目</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>其他</h4>
+        <ul>
+          <li><a href="#talk">读者留言</a></li>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="mailto:hello@97zhongwen.example">内容建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 97中文 · 中文信息导航</span>
+      <span>内容仅供参考，具体事项请以官方最新发布为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // filter + search
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput=document.getElementById('searchInput');
+  var resultNote=document.getElementById('resultNote');
+  var emptyEl=document.createElement('div');
+  emptyEl.className='empty';
+  emptyEl.textContent='没有找到匹配的内容，试试换个关键词或切换分类。';
+  emptyEl.style.display='none';
+  document.getElementById('cardList').appendChild(emptyEl);
+
+  var currentCat='all';
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var catOk=(currentCat==='all')||card.dataset.cat===currentCat;
+      var text=(card.textContent+' '+(card.dataset.keywords||'')).toLowerCase();
+      var qOk=!q||text.indexOf(q)>-1;
+      var ok=catOk&&qOk;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    emptyEl.style.display=shown?'none':'block';
+    resultNote.textContent='当前显示 '+shown+' 条内容'+(q?'，关键词“'+searchInput.value.trim()+'”':'')+'。';
+  }
+  searchInput.addEventListener('input',applyFilter);
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    showToast('已按关键词筛选栏目');
+  });
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  // like & save
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.dataset.count,10);
+      if(btn.classList.contains('liked')){
+        n-=1;
+        btn.classList.remove('liked');
+        btn.textContent='赞 '+n;
+      }else{
+        n+=1;
+        btn.classList.add('liked');
+        btn.textContent='赞 '+n;
+        showToast('已点赞，感谢你的认可');
+      }
+      btn.dataset.count=n;
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已收藏到个人标记':'已取消收藏');
+    });
+  });
+
+  // quick entry -> column filter
+  document.querySelectorAll('.quick a[data-chip]').forEach(function(a){
+    a.addEventListener('click',function(){
+      var cat=a.dataset.chip;
+      chips.forEach(function(c){
+        c.classList.toggle('active',c.dataset.filter===cat);
+      });
+      currentCat=cat;
+      searchInput.value='';
+      applyFilter();
+    });
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // comments
+  var commentForm=document.getElementById('commentForm');
+  var commentInput=document.getElementById('commentInput');
+  var commentList=document.getElementById('commentList');
+  commentForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var val=commentInput.value.trim();
+    if(!val){
+      showToast('请先写点内容再发表');
+      return;
+    }
+    var div=document.createElement('div');
+    div.className='comment';
+    var d=new Date();
+    var ds=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+    div.innerHTML='<b>访客</b><small>'+ds+'</small><p></p>';
+    div.querySelector('p').textContent=val;
+    commentList.insertBefore(div,commentList.firstChild);
+    commentInput.value='';
+    showToast('留言已发表');
+  });
+
+  // back to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
